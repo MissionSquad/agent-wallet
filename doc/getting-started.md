@@ -1,8 +1,8 @@
 # Getting Started
 
-> This guide covers the `agent-wallet` CLI. The npm and PyPI distributions now share the same command structure, though help text formatting may differ slightly.
+> This guide covers the `agent-wallet` CLI for the TypeScript package.
 
-This guide walks you through every CLI command in `@bankofai/agent-wallet` — from installation to signing.
+This guide walks you through every CLI command in `@missionsquad/agent-wallet` — from installation to signing.
 
 ## Prerequisites
 
@@ -12,7 +12,7 @@ This guide walks you through every CLI command in `@bankofai/agent-wallet` — f
 ## 1. Install
 
 ```bash
-$ npm install -g @bankofai/agent-wallet
+$ npm install -g @missionsquad/agent-wallet
 ```
 
 Verify the installation:
@@ -250,7 +250,7 @@ Requires `master.json` to exist; otherwise prints that no wallet data was found.
 | `AGENT_WALLET_DIR` | Default secrets directory |
 | `AGENT_WALLET_PASSWORD` | Default master password when `-p` is not passed |
 
-## 15. File layout (Python / `local_secure`)
+## 15. File layout (`local_secure`)
 
 ```
 ~/.agent-wallet/          (mode 700)
@@ -282,6 +282,6 @@ Requires `master.json` to exist; otherwise prints that no wallet data was found.
 
 ## Next steps
 
-- **Python SDK** — `packages/python/README.md`, `examples/`
-- **TypeScript** — `packages/typescript/README.md` (npm CLI)
-- Resolver helpers — `resolve_wallet`, `resolve_wallet_provider` in Python package
+- SDK overview — `README.md`
+- TypeScript examples — `examples/`
+- Resolver helpers — `resolveWallet`, `resolveWalletProvider`
